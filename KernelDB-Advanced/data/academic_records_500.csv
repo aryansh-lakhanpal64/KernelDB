@@ -1,0 +1,562 @@
+record_id,student_id,student_name,student_email,course_id,course_code,course_title,credits,enrollment_id,semester,grade
+1,1,Aarav Mehta,aarav@demo.kdb,1,CS201,Database Systems,4,1,2026-Semester-1,A+
+2,2,Diya Sharma,diya@demo.kdb,2,CS202,Operating Systems,4,2,2026-Semester-1,A
+3,3,Kabir Singh,kabir@demo.kdb,3,CS203,Computer Networks,3,3,2026-Semester-1,B+
+4,4,Anaya Verma,anaya@demo.kdb,4,CS204,System Design,3,4,2026-Semester-1,B
+5,5,Ishaan Gupta,ishaan@demo.kdb,5,CS205,Data Structures and Algorithms,4,5,2026-Semester-1,A
+6,6,Sara Khan,sara@demo.kdb,6,CS206,Computer Organization and Architecture,4,6,2026-Semester-1,C
+7,7,Vivaan Joshi,vivaan@demo.kdb,7,CS207,Theory of Computation,3,7,2026-Semester-1,B+
+8,8,Myra Kapoor,myra@demo.kdb,8,CS208,Compiler Design,4,8,2026-Semester-1,A
+9,9,Rohan Patel,rohan.patel.009@demo.kdb,9,CS209,Software Engineering,3,9,2026-Semester-1,A+
+10,10,Priya Reddy,priya.reddy.010@demo.kdb,10,CS210,Artificial Intelligence,4,10,2026-Semester-1,B
+11,11,Arjun Nair,arjun.nair.011@demo.kdb,11,CS211,Machine Learning Foundations,4,11,2026-Semester-1,A+
+12,12,Kavya Iyer,kavya.iyer.012@demo.kdb,12,CS212,Distributed Systems,4,12,2026-Semester-1,A
+13,13,Aditya Chauhan,aditya.chauhan.013@demo.kdb,13,CS213,Cryptography and Network Security,3,13,2026-Semester-1,B+
+14,14,Neha Malhotra,neha.malhotra.014@demo.kdb,14,CS214,Cloud Computing Architecture,3,14,2026-Semester-1,B
+15,15,Vikram Bhatia,vikram.bhatia.015@demo.kdb,15,CS215,Discrete Mathematics,4,15,2026-Semester-1,A
+16,16,Pooja Agarwal,pooja.agarwal.016@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,16,2026-Semester-1,C
+17,17,Siddharth Bansal,siddharth.bansal.017@demo.kdb,17,CS217,Linux Kernel and File Systems,4,17,2026-Semester-1,B+
+18,18,Riya Saxena,riya.saxena.018@demo.kdb,18,CS218,Transaction Processing Internals,3,18,2026-Semester-1,A
+19,19,Karan Tiwari,karan.tiwari.019@demo.kdb,19,CS219,Information Retrieval and Indexing,3,19,2026-Semester-1,A+
+20,20,Anjali Pandey,anjali.pandey.020@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,20,2026-Semester-1,B
+21,21,Nikhil Mishra,nikhil.mishra.021@demo.kdb,1,CS201,Database Systems,4,21,2026-Semester-2,A+
+22,22,Shruti Rathore,shruti.rathore.022@demo.kdb,2,CS202,Operating Systems,4,22,2026-Semester-2,A
+23,23,Pranav Rawat,pranav.rawat.023@demo.kdb,3,CS203,Computer Networks,3,23,2026-Semester-2,B+
+24,24,Meera Negi,meera.negi.024@demo.kdb,4,CS204,System Design,3,24,2026-Semester-2,B
+25,25,Harsh Bisht,harsh.bisht.025@demo.kdb,5,CS205,Data Structures and Algorithms,4,25,2026-Semester-2,A
+26,26,Tanvi Uniyal,tanvi.uniyal.026@demo.kdb,6,CS206,Computer Organization and Architecture,4,26,2026-Semester-2,C
+27,27,Yash Nautiyal,yash.nautiyal.027@demo.kdb,7,CS207,Theory of Computation,3,27,2026-Semester-2,B+
+28,28,Nisha Arora,nisha.arora.028@demo.kdb,8,CS208,Compiler Design,4,28,2026-Semester-2,A
+29,29,Dev Khanna,dev.khanna.029@demo.kdb,9,CS209,Software Engineering,3,29,2026-Semester-2,A+
+30,30,Sneha Chopra,sneha.chopra.030@demo.kdb,10,CS210,Artificial Intelligence,4,30,2026-Semester-2,B
+31,31,Aryan Mehta,aryan.mehta.031@demo.kdb,11,CS211,Machine Learning Foundations,4,31,2026-Semester-2,A+
+32,32,Kritika Sharma,kritika.sharma.032@demo.kdb,12,CS212,Distributed Systems,4,32,2026-Semester-2,A
+33,33,Varun Singh,varun.singh.033@demo.kdb,13,CS213,Cryptography and Network Security,3,33,2026-Semester-2,B+
+34,34,Aditi Verma,aditi.verma.034@demo.kdb,14,CS214,Cloud Computing Architecture,3,34,2026-Semester-2,B
+35,35,Rahul Gupta,rahul.gupta.035@demo.kdb,15,CS215,Discrete Mathematics,4,35,2026-Semester-2,A
+36,36,Sakshi Khan,sakshi.khan.036@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,36,2026-Semester-2,C
+37,37,Manish Joshi,manish.joshi.037@demo.kdb,17,CS217,Linux Kernel and File Systems,4,37,2026-Semester-2,B+
+38,38,Divya Kapoor,divya.kapoor.038@demo.kdb,18,CS218,Transaction Processing Internals,3,38,2026-Semester-2,A
+39,39,Gaurav Patel,gaurav.patel.039@demo.kdb,19,CS219,Information Retrieval and Indexing,3,39,2026-Semester-2,A+
+40,40,Swati Reddy,swati.reddy.040@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,40,2026-Semester-2,B
+41,41,Akash Nair,akash.nair.041@demo.kdb,1,CS201,Database Systems,4,41,2025-Semester-1,A+
+42,42,Pallavi Iyer,pallavi.iyer.042@demo.kdb,2,CS202,Operating Systems,4,42,2025-Semester-1,A
+43,43,Tushar Chauhan,tushar.chauhan.043@demo.kdb,3,CS203,Computer Networks,3,43,2025-Semester-1,B+
+44,44,Simran Malhotra,simran.malhotra.044@demo.kdb,4,CS204,System Design,3,44,2025-Semester-1,B
+45,45,Mayank Bhatia,mayank.bhatia.045@demo.kdb,5,CS205,Data Structures and Algorithms,4,45,2025-Semester-1,A
+46,46,Payal Agarwal,payal.agarwal.046@demo.kdb,6,CS206,Computer Organization and Architecture,4,46,2025-Semester-1,C
+47,47,Deepak Bansal,deepak.bansal.047@demo.kdb,7,CS207,Theory of Computation,3,47,2025-Semester-1,B+
+48,48,Bhavna Saxena,bhavna.saxena.048@demo.kdb,8,CS208,Compiler Design,4,48,2025-Semester-1,A
+49,49,Ritvik Tiwari,ritvik.tiwari.049@demo.kdb,9,CS209,Software Engineering,3,49,2025-Semester-1,A+
+50,50,Nandini Pandey,nandini.pandey.050@demo.kdb,10,CS210,Artificial Intelligence,4,50,2025-Semester-1,B
+51,51,Aarav Rathore,aarav.rathore.051@demo.kdb,11,CS211,Machine Learning Foundations,4,51,2025-Semester-1,A+
+52,52,Diya Rawat,diya.rawat.052@demo.kdb,12,CS212,Distributed Systems,4,52,2025-Semester-1,A
+53,53,Kabir Negi,kabir.negi.053@demo.kdb,13,CS213,Cryptography and Network Security,3,53,2025-Semester-1,B+
+54,54,Anaya Bisht,anaya.bisht.054@demo.kdb,14,CS214,Cloud Computing Architecture,3,54,2025-Semester-1,B
+55,55,Ishaan Uniyal,ishaan.uniyal.055@demo.kdb,15,CS215,Discrete Mathematics,4,55,2025-Semester-1,A
+56,56,Sara Nautiyal,sara.nautiyal.056@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,56,2025-Semester-1,C
+57,57,Vivaan Arora,vivaan.arora.057@demo.kdb,17,CS217,Linux Kernel and File Systems,4,57,2025-Semester-1,B+
+58,58,Myra Khanna,myra.khanna.058@demo.kdb,18,CS218,Transaction Processing Internals,3,58,2025-Semester-1,A
+59,59,Rohan Chopra,rohan.chopra.059@demo.kdb,19,CS219,Information Retrieval and Indexing,3,59,2025-Semester-1,A+
+60,60,Priya Mehta,priya.mehta.060@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,60,2025-Semester-1,B
+61,61,Arjun Sharma,arjun.sharma.061@demo.kdb,1,CS201,Database Systems,4,61,2025-Semester-2,A+
+62,62,Kavya Singh,kavya.singh.062@demo.kdb,2,CS202,Operating Systems,4,62,2025-Semester-2,A
+63,63,Aditya Verma,aditya.verma.063@demo.kdb,3,CS203,Computer Networks,3,63,2025-Semester-2,B+
+64,64,Neha Gupta,neha.gupta.064@demo.kdb,4,CS204,System Design,3,64,2025-Semester-2,B
+65,65,Vikram Khan,vikram.khan.065@demo.kdb,5,CS205,Data Structures and Algorithms,4,65,2025-Semester-2,A
+66,66,Pooja Joshi,pooja.joshi.066@demo.kdb,6,CS206,Computer Organization and Architecture,4,66,2025-Semester-2,C
+67,67,Siddharth Kapoor,siddharth.kapoor.067@demo.kdb,7,CS207,Theory of Computation,3,67,2025-Semester-2,B+
+68,68,Riya Patel,riya.patel.068@demo.kdb,8,CS208,Compiler Design,4,68,2025-Semester-2,A
+69,69,Karan Reddy,karan.reddy.069@demo.kdb,9,CS209,Software Engineering,3,69,2025-Semester-2,A+
+70,70,Anjali Nair,anjali.nair.070@demo.kdb,10,CS210,Artificial Intelligence,4,70,2025-Semester-2,B
+71,71,Nikhil Iyer,nikhil.iyer.071@demo.kdb,11,CS211,Machine Learning Foundations,4,71,2025-Semester-2,A+
+72,72,Shruti Chauhan,shruti.chauhan.072@demo.kdb,12,CS212,Distributed Systems,4,72,2025-Semester-2,A
+73,73,Pranav Malhotra,pranav.malhotra.073@demo.kdb,13,CS213,Cryptography and Network Security,3,73,2025-Semester-2,B+
+74,74,Meera Bhatia,meera.bhatia.074@demo.kdb,14,CS214,Cloud Computing Architecture,3,74,2025-Semester-2,B
+75,75,Harsh Agarwal,harsh.agarwal.075@demo.kdb,15,CS215,Discrete Mathematics,4,75,2025-Semester-2,A
+76,76,Tanvi Bansal,tanvi.bansal.076@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,76,2025-Semester-2,C
+77,77,Yash Saxena,yash.saxena.077@demo.kdb,17,CS217,Linux Kernel and File Systems,4,77,2025-Semester-2,B+
+78,78,Nisha Tiwari,nisha.tiwari.078@demo.kdb,18,CS218,Transaction Processing Internals,3,78,2025-Semester-2,A
+79,79,Dev Pandey,dev.pandey.079@demo.kdb,19,CS219,Information Retrieval and Indexing,3,79,2025-Semester-2,A+
+80,80,Sneha Mishra,sneha.mishra.080@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,80,2025-Semester-2,B
+81,81,Aryan Rathore,aryan.rathore.081@demo.kdb,1,CS201,Database Systems,4,81,2026-Semester-1,A+
+82,82,Kritika Rawat,kritika.rawat.082@demo.kdb,2,CS202,Operating Systems,4,82,2026-Semester-1,A
+83,83,Varun Negi,varun.negi.083@demo.kdb,3,CS203,Computer Networks,3,83,2026-Semester-1,B+
+84,84,Aditi Bisht,aditi.bisht.084@demo.kdb,4,CS204,System Design,3,84,2026-Semester-1,B
+85,85,Rahul Uniyal,rahul.uniyal.085@demo.kdb,5,CS205,Data Structures and Algorithms,4,85,2026-Semester-1,A
+86,86,Sakshi Nautiyal,sakshi.nautiyal.086@demo.kdb,6,CS206,Computer Organization and Architecture,4,86,2026-Semester-1,C
+87,87,Manish Arora,manish.arora.087@demo.kdb,7,CS207,Theory of Computation,3,87,2026-Semester-1,B+
+88,88,Divya Khanna,divya.khanna.088@demo.kdb,8,CS208,Compiler Design,4,88,2026-Semester-1,A
+89,89,Gaurav Chopra,gaurav.chopra.089@demo.kdb,9,CS209,Software Engineering,3,89,2026-Semester-1,A+
+90,90,Swati Mehta,swati.mehta.090@demo.kdb,10,CS210,Artificial Intelligence,4,90,2026-Semester-1,B
+91,91,Akash Sharma,akash.sharma.091@demo.kdb,11,CS211,Machine Learning Foundations,4,91,2026-Semester-1,A+
+92,92,Pallavi Singh,pallavi.singh.092@demo.kdb,12,CS212,Distributed Systems,4,92,2026-Semester-1,A
+93,93,Tushar Verma,tushar.verma.093@demo.kdb,13,CS213,Cryptography and Network Security,3,93,2026-Semester-1,B+
+94,94,Simran Gupta,simran.gupta.094@demo.kdb,14,CS214,Cloud Computing Architecture,3,94,2026-Semester-1,B
+95,95,Mayank Khan,mayank.khan.095@demo.kdb,15,CS215,Discrete Mathematics,4,95,2026-Semester-1,A
+96,96,Payal Joshi,payal.joshi.096@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,96,2026-Semester-1,C
+97,97,Deepak Kapoor,deepak.kapoor.097@demo.kdb,17,CS217,Linux Kernel and File Systems,4,97,2026-Semester-1,B+
+98,98,Bhavna Patel,bhavna.patel.098@demo.kdb,18,CS218,Transaction Processing Internals,3,98,2026-Semester-1,A
+99,99,Ritvik Reddy,ritvik.reddy.099@demo.kdb,19,CS219,Information Retrieval and Indexing,3,99,2026-Semester-1,A+
+100,100,Nandini Nair,nandini.nair.100@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,100,2026-Semester-1,B
+101,101,Aarav Chauhan,aarav.chauhan.101@demo.kdb,1,CS201,Database Systems,4,101,2026-Semester-2,A+
+102,102,Diya Malhotra,diya.malhotra.102@demo.kdb,2,CS202,Operating Systems,4,102,2026-Semester-2,A
+103,103,Kabir Bhatia,kabir.bhatia.103@demo.kdb,3,CS203,Computer Networks,3,103,2026-Semester-2,B+
+104,104,Anaya Agarwal,anaya.agarwal.104@demo.kdb,4,CS204,System Design,3,104,2026-Semester-2,B
+105,105,Ishaan Bansal,ishaan.bansal.105@demo.kdb,5,CS205,Data Structures and Algorithms,4,105,2026-Semester-2,A
+106,106,Sara Saxena,sara.saxena.106@demo.kdb,6,CS206,Computer Organization and Architecture,4,106,2026-Semester-2,C
+107,107,Vivaan Tiwari,vivaan.tiwari.107@demo.kdb,7,CS207,Theory of Computation,3,107,2026-Semester-2,B+
+108,108,Myra Pandey,myra.pandey.108@demo.kdb,8,CS208,Compiler Design,4,108,2026-Semester-2,A
+109,109,Rohan Mishra,rohan.mishra.109@demo.kdb,9,CS209,Software Engineering,3,109,2026-Semester-2,A+
+110,110,Priya Rathore,priya.rathore.110@demo.kdb,10,CS210,Artificial Intelligence,4,110,2026-Semester-2,B
+111,111,Arjun Rawat,arjun.rawat.111@demo.kdb,11,CS211,Machine Learning Foundations,4,111,2026-Semester-2,A+
+112,112,Kavya Negi,kavya.negi.112@demo.kdb,12,CS212,Distributed Systems,4,112,2026-Semester-2,A
+113,113,Aditya Bisht,aditya.bisht.113@demo.kdb,13,CS213,Cryptography and Network Security,3,113,2026-Semester-2,B+
+114,114,Neha Uniyal,neha.uniyal.114@demo.kdb,14,CS214,Cloud Computing Architecture,3,114,2026-Semester-2,B
+115,115,Vikram Nautiyal,vikram.nautiyal.115@demo.kdb,15,CS215,Discrete Mathematics,4,115,2026-Semester-2,A
+116,116,Pooja Arora,pooja.arora.116@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,116,2026-Semester-2,C
+117,117,Siddharth Khanna,siddharth.khanna.117@demo.kdb,17,CS217,Linux Kernel and File Systems,4,117,2026-Semester-2,B+
+118,118,Riya Chopra,riya.chopra.118@demo.kdb,18,CS218,Transaction Processing Internals,3,118,2026-Semester-2,A
+119,119,Karan Mehta,karan.mehta.119@demo.kdb,19,CS219,Information Retrieval and Indexing,3,119,2026-Semester-2,A+
+120,120,Anjali Sharma,anjali.sharma.120@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,120,2026-Semester-2,B
+121,121,Nikhil Singh,nikhil.singh.121@demo.kdb,1,CS201,Database Systems,4,121,2025-Semester-1,A+
+122,122,Shruti Verma,shruti.verma.122@demo.kdb,2,CS202,Operating Systems,4,122,2025-Semester-1,A
+123,123,Pranav Gupta,pranav.gupta.123@demo.kdb,3,CS203,Computer Networks,3,123,2025-Semester-1,B+
+124,124,Meera Khan,meera.khan.124@demo.kdb,4,CS204,System Design,3,124,2025-Semester-1,B
+125,125,Harsh Joshi,harsh.joshi.125@demo.kdb,5,CS205,Data Structures and Algorithms,4,125,2025-Semester-1,A
+126,126,Tanvi Kapoor,tanvi.kapoor.126@demo.kdb,6,CS206,Computer Organization and Architecture,4,126,2025-Semester-1,C
+127,127,Yash Patel,yash.patel.127@demo.kdb,7,CS207,Theory of Computation,3,127,2025-Semester-1,B+
+128,128,Nisha Reddy,nisha.reddy.128@demo.kdb,8,CS208,Compiler Design,4,128,2025-Semester-1,A
+129,129,Dev Nair,dev.nair.129@demo.kdb,9,CS209,Software Engineering,3,129,2025-Semester-1,A+
+130,130,Sneha Iyer,sneha.iyer.130@demo.kdb,10,CS210,Artificial Intelligence,4,130,2025-Semester-1,B
+131,131,Aryan Chauhan,aryan.chauhan.131@demo.kdb,11,CS211,Machine Learning Foundations,4,131,2025-Semester-1,A+
+132,132,Kritika Malhotra,kritika.malhotra.132@demo.kdb,12,CS212,Distributed Systems,4,132,2025-Semester-1,A
+133,133,Varun Bhatia,varun.bhatia.133@demo.kdb,13,CS213,Cryptography and Network Security,3,133,2025-Semester-1,B+
+134,134,Aditi Agarwal,aditi.agarwal.134@demo.kdb,14,CS214,Cloud Computing Architecture,3,134,2025-Semester-1,B
+135,135,Rahul Bansal,rahul.bansal.135@demo.kdb,15,CS215,Discrete Mathematics,4,135,2025-Semester-1,A
+136,136,Sakshi Saxena,sakshi.saxena.136@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,136,2025-Semester-1,C
+137,137,Manish Tiwari,manish.tiwari.137@demo.kdb,17,CS217,Linux Kernel and File Systems,4,137,2025-Semester-1,B+
+138,138,Divya Pandey,divya.pandey.138@demo.kdb,18,CS218,Transaction Processing Internals,3,138,2025-Semester-1,A
+139,139,Gaurav Mishra,gaurav.mishra.139@demo.kdb,19,CS219,Information Retrieval and Indexing,3,139,2025-Semester-1,A+
+140,140,Swati Rathore,swati.rathore.140@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,140,2025-Semester-1,B
+141,141,Akash Rawat,akash.rawat.141@demo.kdb,1,CS201,Database Systems,4,141,2025-Semester-2,A+
+142,142,Pallavi Negi,pallavi.negi.142@demo.kdb,2,CS202,Operating Systems,4,142,2025-Semester-2,A
+143,143,Tushar Bisht,tushar.bisht.143@demo.kdb,3,CS203,Computer Networks,3,143,2025-Semester-2,B+
+144,144,Simran Uniyal,simran.uniyal.144@demo.kdb,4,CS204,System Design,3,144,2025-Semester-2,B
+145,145,Mayank Nautiyal,mayank.nautiyal.145@demo.kdb,5,CS205,Data Structures and Algorithms,4,145,2025-Semester-2,A
+146,146,Payal Arora,payal.arora.146@demo.kdb,6,CS206,Computer Organization and Architecture,4,146,2025-Semester-2,C
+147,147,Deepak Khanna,deepak.khanna.147@demo.kdb,7,CS207,Theory of Computation,3,147,2025-Semester-2,B+
+148,148,Bhavna Chopra,bhavna.chopra.148@demo.kdb,8,CS208,Compiler Design,4,148,2025-Semester-2,A
+149,149,Ritvik Mehta,ritvik.mehta.149@demo.kdb,9,CS209,Software Engineering,3,149,2025-Semester-2,A+
+150,150,Nandini Sharma,nandini.sharma.150@demo.kdb,10,CS210,Artificial Intelligence,4,150,2025-Semester-2,B
+151,151,Aarav Verma,aarav.verma.151@demo.kdb,11,CS211,Machine Learning Foundations,4,151,2025-Semester-2,A+
+152,152,Diya Gupta,diya.gupta.152@demo.kdb,12,CS212,Distributed Systems,4,152,2025-Semester-2,A
+153,153,Kabir Khan,kabir.khan.153@demo.kdb,13,CS213,Cryptography and Network Security,3,153,2025-Semester-2,B+
+154,154,Anaya Joshi,anaya.joshi.154@demo.kdb,14,CS214,Cloud Computing Architecture,3,154,2025-Semester-2,B
+155,155,Ishaan Kapoor,ishaan.kapoor.155@demo.kdb,15,CS215,Discrete Mathematics,4,155,2025-Semester-2,A
+156,156,Sara Patel,sara.patel.156@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,156,2025-Semester-2,C
+157,157,Vivaan Reddy,vivaan.reddy.157@demo.kdb,17,CS217,Linux Kernel and File Systems,4,157,2025-Semester-2,B+
+158,158,Myra Nair,myra.nair.158@demo.kdb,18,CS218,Transaction Processing Internals,3,158,2025-Semester-2,A
+159,159,Rohan Iyer,rohan.iyer.159@demo.kdb,19,CS219,Information Retrieval and Indexing,3,159,2025-Semester-2,A+
+160,160,Priya Chauhan,priya.chauhan.160@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,160,2025-Semester-2,B
+161,161,Arjun Malhotra,arjun.malhotra.161@demo.kdb,1,CS201,Database Systems,4,161,2026-Semester-1,A+
+162,162,Kavya Bhatia,kavya.bhatia.162@demo.kdb,2,CS202,Operating Systems,4,162,2026-Semester-1,A
+163,163,Aditya Agarwal,aditya.agarwal.163@demo.kdb,3,CS203,Computer Networks,3,163,2026-Semester-1,B+
+164,164,Neha Bansal,neha.bansal.164@demo.kdb,4,CS204,System Design,3,164,2026-Semester-1,B
+165,165,Vikram Saxena,vikram.saxena.165@demo.kdb,5,CS205,Data Structures and Algorithms,4,165,2026-Semester-1,A
+166,166,Pooja Tiwari,pooja.tiwari.166@demo.kdb,6,CS206,Computer Organization and Architecture,4,166,2026-Semester-1,C
+167,167,Siddharth Pandey,siddharth.pandey.167@demo.kdb,7,CS207,Theory of Computation,3,167,2026-Semester-1,B+
+168,168,Riya Mishra,riya.mishra.168@demo.kdb,8,CS208,Compiler Design,4,168,2026-Semester-1,A
+169,169,Karan Rathore,karan.rathore.169@demo.kdb,9,CS209,Software Engineering,3,169,2026-Semester-1,A+
+170,170,Anjali Rawat,anjali.rawat.170@demo.kdb,10,CS210,Artificial Intelligence,4,170,2026-Semester-1,B
+171,171,Nikhil Negi,nikhil.negi.171@demo.kdb,11,CS211,Machine Learning Foundations,4,171,2026-Semester-1,A+
+172,172,Shruti Bisht,shruti.bisht.172@demo.kdb,12,CS212,Distributed Systems,4,172,2026-Semester-1,A
+173,173,Pranav Uniyal,pranav.uniyal.173@demo.kdb,13,CS213,Cryptography and Network Security,3,173,2026-Semester-1,B+
+174,174,Meera Nautiyal,meera.nautiyal.174@demo.kdb,14,CS214,Cloud Computing Architecture,3,174,2026-Semester-1,B
+175,175,Harsh Arora,harsh.arora.175@demo.kdb,15,CS215,Discrete Mathematics,4,175,2026-Semester-1,A
+176,176,Tanvi Khanna,tanvi.khanna.176@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,176,2026-Semester-1,C
+177,177,Yash Chopra,yash.chopra.177@demo.kdb,17,CS217,Linux Kernel and File Systems,4,177,2026-Semester-1,B+
+178,178,Nisha Mehta,nisha.mehta.178@demo.kdb,18,CS218,Transaction Processing Internals,3,178,2026-Semester-1,A
+179,179,Dev Sharma,dev.sharma.179@demo.kdb,19,CS219,Information Retrieval and Indexing,3,179,2026-Semester-1,A+
+180,180,Sneha Singh,sneha.singh.180@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,180,2026-Semester-1,B
+181,181,Aryan Verma,aryan.verma.181@demo.kdb,1,CS201,Database Systems,4,181,2026-Semester-2,A+
+182,182,Kritika Gupta,kritika.gupta.182@demo.kdb,2,CS202,Operating Systems,4,182,2026-Semester-2,A
+183,183,Varun Khan,varun.khan.183@demo.kdb,3,CS203,Computer Networks,3,183,2026-Semester-2,B+
+184,184,Aditi Joshi,aditi.joshi.184@demo.kdb,4,CS204,System Design,3,184,2026-Semester-2,B
+185,185,Rahul Kapoor,rahul.kapoor.185@demo.kdb,5,CS205,Data Structures and Algorithms,4,185,2026-Semester-2,A
+186,186,Sakshi Patel,sakshi.patel.186@demo.kdb,6,CS206,Computer Organization and Architecture,4,186,2026-Semester-2,C
+187,187,Manish Reddy,manish.reddy.187@demo.kdb,7,CS207,Theory of Computation,3,187,2026-Semester-2,B+
+188,188,Divya Nair,divya.nair.188@demo.kdb,8,CS208,Compiler Design,4,188,2026-Semester-2,A
+189,189,Gaurav Iyer,gaurav.iyer.189@demo.kdb,9,CS209,Software Engineering,3,189,2026-Semester-2,A+
+190,190,Swati Chauhan,swati.chauhan.190@demo.kdb,10,CS210,Artificial Intelligence,4,190,2026-Semester-2,B
+191,191,Akash Malhotra,akash.malhotra.191@demo.kdb,11,CS211,Machine Learning Foundations,4,191,2026-Semester-2,A+
+192,192,Pallavi Bhatia,pallavi.bhatia.192@demo.kdb,12,CS212,Distributed Systems,4,192,2026-Semester-2,A
+193,193,Tushar Agarwal,tushar.agarwal.193@demo.kdb,13,CS213,Cryptography and Network Security,3,193,2026-Semester-2,B+
+194,194,Simran Bansal,simran.bansal.194@demo.kdb,14,CS214,Cloud Computing Architecture,3,194,2026-Semester-2,B
+195,195,Mayank Saxena,mayank.saxena.195@demo.kdb,15,CS215,Discrete Mathematics,4,195,2026-Semester-2,A
+196,196,Payal Tiwari,payal.tiwari.196@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,196,2026-Semester-2,C
+197,197,Deepak Pandey,deepak.pandey.197@demo.kdb,17,CS217,Linux Kernel and File Systems,4,197,2026-Semester-2,B+
+198,198,Bhavna Mishra,bhavna.mishra.198@demo.kdb,18,CS218,Transaction Processing Internals,3,198,2026-Semester-2,A
+199,199,Ritvik Rathore,ritvik.rathore.199@demo.kdb,19,CS219,Information Retrieval and Indexing,3,199,2026-Semester-2,A+
+200,200,Nandini Rawat,nandini.rawat.200@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,200,2026-Semester-2,B
+201,201,Aarav Bisht,aarav.bisht.201@demo.kdb,1,CS201,Database Systems,4,201,2025-Semester-1,A+
+202,202,Diya Uniyal,diya.uniyal.202@demo.kdb,2,CS202,Operating Systems,4,202,2025-Semester-1,A
+203,203,Kabir Nautiyal,kabir.nautiyal.203@demo.kdb,3,CS203,Computer Networks,3,203,2025-Semester-1,B+
+204,204,Anaya Arora,anaya.arora.204@demo.kdb,4,CS204,System Design,3,204,2025-Semester-1,B
+205,205,Ishaan Khanna,ishaan.khanna.205@demo.kdb,5,CS205,Data Structures and Algorithms,4,205,2025-Semester-1,A
+206,206,Sara Chopra,sara.chopra.206@demo.kdb,6,CS206,Computer Organization and Architecture,4,206,2025-Semester-1,C
+207,207,Vivaan Mehta,vivaan.mehta.207@demo.kdb,7,CS207,Theory of Computation,3,207,2025-Semester-1,B+
+208,208,Myra Sharma,myra.sharma.208@demo.kdb,8,CS208,Compiler Design,4,208,2025-Semester-1,A
+209,209,Rohan Singh,rohan.singh.209@demo.kdb,9,CS209,Software Engineering,3,209,2025-Semester-1,A+
+210,210,Priya Verma,priya.verma.210@demo.kdb,10,CS210,Artificial Intelligence,4,210,2025-Semester-1,B
+211,211,Arjun Gupta,arjun.gupta.211@demo.kdb,11,CS211,Machine Learning Foundations,4,211,2025-Semester-1,A+
+212,212,Kavya Khan,kavya.khan.212@demo.kdb,12,CS212,Distributed Systems,4,212,2025-Semester-1,A
+213,213,Aditya Joshi,aditya.joshi.213@demo.kdb,13,CS213,Cryptography and Network Security,3,213,2025-Semester-1,B+
+214,214,Neha Kapoor,neha.kapoor.214@demo.kdb,14,CS214,Cloud Computing Architecture,3,214,2025-Semester-1,B
+215,215,Vikram Patel,vikram.patel.215@demo.kdb,15,CS215,Discrete Mathematics,4,215,2025-Semester-1,A
+216,216,Pooja Reddy,pooja.reddy.216@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,216,2025-Semester-1,C
+217,217,Siddharth Nair,siddharth.nair.217@demo.kdb,17,CS217,Linux Kernel and File Systems,4,217,2025-Semester-1,B+
+218,218,Riya Iyer,riya.iyer.218@demo.kdb,18,CS218,Transaction Processing Internals,3,218,2025-Semester-1,A
+219,219,Karan Chauhan,karan.chauhan.219@demo.kdb,19,CS219,Information Retrieval and Indexing,3,219,2025-Semester-1,A+
+220,220,Anjali Malhotra,anjali.malhotra.220@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,220,2025-Semester-1,B
+221,221,Nikhil Bhatia,nikhil.bhatia.221@demo.kdb,1,CS201,Database Systems,4,221,2025-Semester-2,A+
+222,222,Shruti Agarwal,shruti.agarwal.222@demo.kdb,2,CS202,Operating Systems,4,222,2025-Semester-2,A
+223,223,Pranav Bansal,pranav.bansal.223@demo.kdb,3,CS203,Computer Networks,3,223,2025-Semester-2,B+
+224,224,Meera Saxena,meera.saxena.224@demo.kdb,4,CS204,System Design,3,224,2025-Semester-2,B
+225,225,Harsh Tiwari,harsh.tiwari.225@demo.kdb,5,CS205,Data Structures and Algorithms,4,225,2025-Semester-2,A
+226,226,Tanvi Pandey,tanvi.pandey.226@demo.kdb,6,CS206,Computer Organization and Architecture,4,226,2025-Semester-2,C
+227,227,Yash Mishra,yash.mishra.227@demo.kdb,7,CS207,Theory of Computation,3,227,2025-Semester-2,B+
+228,228,Nisha Rathore,nisha.rathore.228@demo.kdb,8,CS208,Compiler Design,4,228,2025-Semester-2,A
+229,229,Dev Rawat,dev.rawat.229@demo.kdb,9,CS209,Software Engineering,3,229,2025-Semester-2,A+
+230,230,Sneha Negi,sneha.negi.230@demo.kdb,10,CS210,Artificial Intelligence,4,230,2025-Semester-2,B
+231,231,Aryan Bisht,aryan.bisht.231@demo.kdb,11,CS211,Machine Learning Foundations,4,231,2025-Semester-2,A+
+232,232,Kritika Uniyal,kritika.uniyal.232@demo.kdb,12,CS212,Distributed Systems,4,232,2025-Semester-2,A
+233,233,Varun Nautiyal,varun.nautiyal.233@demo.kdb,13,CS213,Cryptography and Network Security,3,233,2025-Semester-2,B+
+234,234,Aditi Arora,aditi.arora.234@demo.kdb,14,CS214,Cloud Computing Architecture,3,234,2025-Semester-2,B
+235,235,Rahul Khanna,rahul.khanna.235@demo.kdb,15,CS215,Discrete Mathematics,4,235,2025-Semester-2,A
+236,236,Sakshi Chopra,sakshi.chopra.236@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,236,2025-Semester-2,C
+237,237,Manish Mehta,manish.mehta.237@demo.kdb,17,CS217,Linux Kernel and File Systems,4,237,2025-Semester-2,B+
+238,238,Divya Sharma,divya.sharma.238@demo.kdb,18,CS218,Transaction Processing Internals,3,238,2025-Semester-2,A
+239,239,Gaurav Singh,gaurav.singh.239@demo.kdb,19,CS219,Information Retrieval and Indexing,3,239,2025-Semester-2,A+
+240,240,Swati Verma,swati.verma.240@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,240,2025-Semester-2,B
+241,241,Akash Gupta,akash.gupta.241@demo.kdb,1,CS201,Database Systems,4,241,2026-Semester-1,A+
+242,242,Pallavi Khan,pallavi.khan.242@demo.kdb,2,CS202,Operating Systems,4,242,2026-Semester-1,A
+243,243,Tushar Joshi,tushar.joshi.243@demo.kdb,3,CS203,Computer Networks,3,243,2026-Semester-1,B+
+244,244,Simran Kapoor,simran.kapoor.244@demo.kdb,4,CS204,System Design,3,244,2026-Semester-1,B
+245,245,Mayank Patel,mayank.patel.245@demo.kdb,5,CS205,Data Structures and Algorithms,4,245,2026-Semester-1,A
+246,246,Payal Reddy,payal.reddy.246@demo.kdb,6,CS206,Computer Organization and Architecture,4,246,2026-Semester-1,C
+247,247,Deepak Nair,deepak.nair.247@demo.kdb,7,CS207,Theory of Computation,3,247,2026-Semester-1,B+
+248,248,Bhavna Iyer,bhavna.iyer.248@demo.kdb,8,CS208,Compiler Design,4,248,2026-Semester-1,A
+249,249,Ritvik Chauhan,ritvik.chauhan.249@demo.kdb,9,CS209,Software Engineering,3,249,2026-Semester-1,A+
+250,250,Nandini Malhotra,nandini.malhotra.250@demo.kdb,10,CS210,Artificial Intelligence,4,250,2026-Semester-1,B
+251,251,Aarav Agarwal,aarav.agarwal.251@demo.kdb,11,CS211,Machine Learning Foundations,4,251,2026-Semester-1,A+
+252,252,Diya Bansal,diya.bansal.252@demo.kdb,12,CS212,Distributed Systems,4,252,2026-Semester-1,A
+253,253,Kabir Saxena,kabir.saxena.253@demo.kdb,13,CS213,Cryptography and Network Security,3,253,2026-Semester-1,B+
+254,254,Anaya Tiwari,anaya.tiwari.254@demo.kdb,14,CS214,Cloud Computing Architecture,3,254,2026-Semester-1,B
+255,255,Ishaan Pandey,ishaan.pandey.255@demo.kdb,15,CS215,Discrete Mathematics,4,255,2026-Semester-1,A
+256,256,Sara Mishra,sara.mishra.256@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,256,2026-Semester-1,C
+257,257,Vivaan Rathore,vivaan.rathore.257@demo.kdb,17,CS217,Linux Kernel and File Systems,4,257,2026-Semester-1,B+
+258,258,Myra Rawat,myra.rawat.258@demo.kdb,18,CS218,Transaction Processing Internals,3,258,2026-Semester-1,A
+259,259,Rohan Negi,rohan.negi.259@demo.kdb,19,CS219,Information Retrieval and Indexing,3,259,2026-Semester-1,A+
+260,260,Priya Bisht,priya.bisht.260@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,260,2026-Semester-1,B
+261,261,Arjun Uniyal,arjun.uniyal.261@demo.kdb,1,CS201,Database Systems,4,261,2026-Semester-2,A+
+262,262,Kavya Nautiyal,kavya.nautiyal.262@demo.kdb,2,CS202,Operating Systems,4,262,2026-Semester-2,A
+263,263,Aditya Arora,aditya.arora.263@demo.kdb,3,CS203,Computer Networks,3,263,2026-Semester-2,B+
+264,264,Neha Khanna,neha.khanna.264@demo.kdb,4,CS204,System Design,3,264,2026-Semester-2,B
+265,265,Vikram Chopra,vikram.chopra.265@demo.kdb,5,CS205,Data Structures and Algorithms,4,265,2026-Semester-2,A
+266,266,Pooja Mehta,pooja.mehta.266@demo.kdb,6,CS206,Computer Organization and Architecture,4,266,2026-Semester-2,C
+267,267,Siddharth Sharma,siddharth.sharma.267@demo.kdb,7,CS207,Theory of Computation,3,267,2026-Semester-2,B+
+268,268,Riya Singh,riya.singh.268@demo.kdb,8,CS208,Compiler Design,4,268,2026-Semester-2,A
+269,269,Karan Verma,karan.verma.269@demo.kdb,9,CS209,Software Engineering,3,269,2026-Semester-2,A+
+270,270,Anjali Gupta,anjali.gupta.270@demo.kdb,10,CS210,Artificial Intelligence,4,270,2026-Semester-2,B
+271,271,Nikhil Khan,nikhil.khan.271@demo.kdb,11,CS211,Machine Learning Foundations,4,271,2026-Semester-2,A+
+272,272,Shruti Joshi,shruti.joshi.272@demo.kdb,12,CS212,Distributed Systems,4,272,2026-Semester-2,A
+273,273,Pranav Kapoor,pranav.kapoor.273@demo.kdb,13,CS213,Cryptography and Network Security,3,273,2026-Semester-2,B+
+274,274,Meera Patel,meera.patel.274@demo.kdb,14,CS214,Cloud Computing Architecture,3,274,2026-Semester-2,B
+275,275,Harsh Reddy,harsh.reddy.275@demo.kdb,15,CS215,Discrete Mathematics,4,275,2026-Semester-2,A
+276,276,Tanvi Nair,tanvi.nair.276@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,276,2026-Semester-2,C
+277,277,Yash Iyer,yash.iyer.277@demo.kdb,17,CS217,Linux Kernel and File Systems,4,277,2026-Semester-2,B+
+278,278,Nisha Chauhan,nisha.chauhan.278@demo.kdb,18,CS218,Transaction Processing Internals,3,278,2026-Semester-2,A
+279,279,Dev Malhotra,dev.malhotra.279@demo.kdb,19,CS219,Information Retrieval and Indexing,3,279,2026-Semester-2,A+
+280,280,Sneha Bhatia,sneha.bhatia.280@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,280,2026-Semester-2,B
+281,281,Aryan Agarwal,aryan.agarwal.281@demo.kdb,1,CS201,Database Systems,4,281,2025-Semester-1,A+
+282,282,Kritika Bansal,kritika.bansal.282@demo.kdb,2,CS202,Operating Systems,4,282,2025-Semester-1,A
+283,283,Varun Saxena,varun.saxena.283@demo.kdb,3,CS203,Computer Networks,3,283,2025-Semester-1,B+
+284,284,Aditi Tiwari,aditi.tiwari.284@demo.kdb,4,CS204,System Design,3,284,2025-Semester-1,B
+285,285,Rahul Pandey,rahul.pandey.285@demo.kdb,5,CS205,Data Structures and Algorithms,4,285,2025-Semester-1,A
+286,286,Sakshi Mishra,sakshi.mishra.286@demo.kdb,6,CS206,Computer Organization and Architecture,4,286,2025-Semester-1,C
+287,287,Manish Rathore,manish.rathore.287@demo.kdb,7,CS207,Theory of Computation,3,287,2025-Semester-1,B+
+288,288,Divya Rawat,divya.rawat.288@demo.kdb,8,CS208,Compiler Design,4,288,2025-Semester-1,A
+289,289,Gaurav Negi,gaurav.negi.289@demo.kdb,9,CS209,Software Engineering,3,289,2025-Semester-1,A+
+290,290,Swati Bisht,swati.bisht.290@demo.kdb,10,CS210,Artificial Intelligence,4,290,2025-Semester-1,B
+291,291,Akash Uniyal,akash.uniyal.291@demo.kdb,11,CS211,Machine Learning Foundations,4,291,2025-Semester-1,A+
+292,292,Pallavi Nautiyal,pallavi.nautiyal.292@demo.kdb,12,CS212,Distributed Systems,4,292,2025-Semester-1,A
+293,293,Tushar Arora,tushar.arora.293@demo.kdb,13,CS213,Cryptography and Network Security,3,293,2025-Semester-1,B+
+294,294,Simran Khanna,simran.khanna.294@demo.kdb,14,CS214,Cloud Computing Architecture,3,294,2025-Semester-1,B
+295,295,Mayank Chopra,mayank.chopra.295@demo.kdb,15,CS215,Discrete Mathematics,4,295,2025-Semester-1,A
+296,296,Payal Mehta,payal.mehta.296@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,296,2025-Semester-1,C
+297,297,Deepak Sharma,deepak.sharma.297@demo.kdb,17,CS217,Linux Kernel and File Systems,4,297,2025-Semester-1,B+
+298,298,Bhavna Singh,bhavna.singh.298@demo.kdb,18,CS218,Transaction Processing Internals,3,298,2025-Semester-1,A
+299,299,Ritvik Verma,ritvik.verma.299@demo.kdb,19,CS219,Information Retrieval and Indexing,3,299,2025-Semester-1,A+
+300,300,Nandini Gupta,nandini.gupta.300@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,300,2025-Semester-1,B
+301,301,Aarav Joshi,aarav.joshi.301@demo.kdb,1,CS201,Database Systems,4,301,2025-Semester-2,A+
+302,302,Diya Kapoor,diya.kapoor.302@demo.kdb,2,CS202,Operating Systems,4,302,2025-Semester-2,A
+303,303,Kabir Patel,kabir.patel.303@demo.kdb,3,CS203,Computer Networks,3,303,2025-Semester-2,B+
+304,304,Anaya Reddy,anaya.reddy.304@demo.kdb,4,CS204,System Design,3,304,2025-Semester-2,B
+305,305,Ishaan Nair,ishaan.nair.305@demo.kdb,5,CS205,Data Structures and Algorithms,4,305,2025-Semester-2,A
+306,306,Sara Iyer,sara.iyer.306@demo.kdb,6,CS206,Computer Organization and Architecture,4,306,2025-Semester-2,C
+307,307,Vivaan Chauhan,vivaan.chauhan.307@demo.kdb,7,CS207,Theory of Computation,3,307,2025-Semester-2,B+
+308,308,Myra Malhotra,myra.malhotra.308@demo.kdb,8,CS208,Compiler Design,4,308,2025-Semester-2,A
+309,309,Rohan Bhatia,rohan.bhatia.309@demo.kdb,9,CS209,Software Engineering,3,309,2025-Semester-2,A+
+310,310,Priya Agarwal,priya.agarwal.310@demo.kdb,10,CS210,Artificial Intelligence,4,310,2025-Semester-2,B
+311,311,Arjun Bansal,arjun.bansal.311@demo.kdb,11,CS211,Machine Learning Foundations,4,311,2025-Semester-2,A+
+312,312,Kavya Saxena,kavya.saxena.312@demo.kdb,12,CS212,Distributed Systems,4,312,2025-Semester-2,A
+313,313,Aditya Tiwari,aditya.tiwari.313@demo.kdb,13,CS213,Cryptography and Network Security,3,313,2025-Semester-2,B+
+314,314,Neha Pandey,neha.pandey.314@demo.kdb,14,CS214,Cloud Computing Architecture,3,314,2025-Semester-2,B
+315,315,Vikram Mishra,vikram.mishra.315@demo.kdb,15,CS215,Discrete Mathematics,4,315,2025-Semester-2,A
+316,316,Pooja Rathore,pooja.rathore.316@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,316,2025-Semester-2,C
+317,317,Siddharth Rawat,siddharth.rawat.317@demo.kdb,17,CS217,Linux Kernel and File Systems,4,317,2025-Semester-2,B+
+318,318,Riya Negi,riya.negi.318@demo.kdb,18,CS218,Transaction Processing Internals,3,318,2025-Semester-2,A
+319,319,Karan Bisht,karan.bisht.319@demo.kdb,19,CS219,Information Retrieval and Indexing,3,319,2025-Semester-2,A+
+320,320,Anjali Uniyal,anjali.uniyal.320@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,320,2025-Semester-2,B
+321,321,Nikhil Nautiyal,nikhil.nautiyal.321@demo.kdb,1,CS201,Database Systems,4,321,2026-Semester-1,A+
+322,322,Shruti Arora,shruti.arora.322@demo.kdb,2,CS202,Operating Systems,4,322,2026-Semester-1,A
+323,323,Pranav Khanna,pranav.khanna.323@demo.kdb,3,CS203,Computer Networks,3,323,2026-Semester-1,B+
+324,324,Meera Chopra,meera.chopra.324@demo.kdb,4,CS204,System Design,3,324,2026-Semester-1,B
+325,325,Harsh Mehta,harsh.mehta.325@demo.kdb,5,CS205,Data Structures and Algorithms,4,325,2026-Semester-1,A
+326,326,Tanvi Sharma,tanvi.sharma.326@demo.kdb,6,CS206,Computer Organization and Architecture,4,326,2026-Semester-1,C
+327,327,Yash Singh,yash.singh.327@demo.kdb,7,CS207,Theory of Computation,3,327,2026-Semester-1,B+
+328,328,Nisha Verma,nisha.verma.328@demo.kdb,8,CS208,Compiler Design,4,328,2026-Semester-1,A
+329,329,Dev Gupta,dev.gupta.329@demo.kdb,9,CS209,Software Engineering,3,329,2026-Semester-1,A+
+330,330,Sneha Khan,sneha.khan.330@demo.kdb,10,CS210,Artificial Intelligence,4,330,2026-Semester-1,B
+331,331,Aryan Joshi,aryan.joshi.331@demo.kdb,11,CS211,Machine Learning Foundations,4,331,2026-Semester-1,A+
+332,332,Kritika Kapoor,kritika.kapoor.332@demo.kdb,12,CS212,Distributed Systems,4,332,2026-Semester-1,A
+333,333,Varun Patel,varun.patel.333@demo.kdb,13,CS213,Cryptography and Network Security,3,333,2026-Semester-1,B+
+334,334,Aditi Reddy,aditi.reddy.334@demo.kdb,14,CS214,Cloud Computing Architecture,3,334,2026-Semester-1,B
+335,335,Rahul Nair,rahul.nair.335@demo.kdb,15,CS215,Discrete Mathematics,4,335,2026-Semester-1,A
+336,336,Sakshi Iyer,sakshi.iyer.336@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,336,2026-Semester-1,C
+337,337,Manish Chauhan,manish.chauhan.337@demo.kdb,17,CS217,Linux Kernel and File Systems,4,337,2026-Semester-1,B+
+338,338,Divya Malhotra,divya.malhotra.338@demo.kdb,18,CS218,Transaction Processing Internals,3,338,2026-Semester-1,A
+339,339,Gaurav Bhatia,gaurav.bhatia.339@demo.kdb,19,CS219,Information Retrieval and Indexing,3,339,2026-Semester-1,A+
+340,340,Swati Agarwal,swati.agarwal.340@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,340,2026-Semester-1,B
+341,341,Akash Bansal,akash.bansal.341@demo.kdb,1,CS201,Database Systems,4,341,2026-Semester-2,A+
+342,342,Pallavi Saxena,pallavi.saxena.342@demo.kdb,2,CS202,Operating Systems,4,342,2026-Semester-2,A
+343,343,Tushar Tiwari,tushar.tiwari.343@demo.kdb,3,CS203,Computer Networks,3,343,2026-Semester-2,B+
+344,344,Simran Pandey,simran.pandey.344@demo.kdb,4,CS204,System Design,3,344,2026-Semester-2,B
+345,345,Mayank Mishra,mayank.mishra.345@demo.kdb,5,CS205,Data Structures and Algorithms,4,345,2026-Semester-2,A
+346,346,Payal Rathore,payal.rathore.346@demo.kdb,6,CS206,Computer Organization and Architecture,4,346,2026-Semester-2,C
+347,347,Deepak Rawat,deepak.rawat.347@demo.kdb,7,CS207,Theory of Computation,3,347,2026-Semester-2,B+
+348,348,Bhavna Negi,bhavna.negi.348@demo.kdb,8,CS208,Compiler Design,4,348,2026-Semester-2,A
+349,349,Ritvik Bisht,ritvik.bisht.349@demo.kdb,9,CS209,Software Engineering,3,349,2026-Semester-2,A+
+350,350,Nandini Uniyal,nandini.uniyal.350@demo.kdb,10,CS210,Artificial Intelligence,4,350,2026-Semester-2,B
+351,351,Aarav Arora,aarav.arora.351@demo.kdb,11,CS211,Machine Learning Foundations,4,351,2026-Semester-2,A+
+352,352,Diya Khanna,diya.khanna.352@demo.kdb,12,CS212,Distributed Systems,4,352,2026-Semester-2,A
+353,353,Kabir Chopra,kabir.chopra.353@demo.kdb,13,CS213,Cryptography and Network Security,3,353,2026-Semester-2,B+
+354,354,Anaya Mehta,anaya.mehta.354@demo.kdb,14,CS214,Cloud Computing Architecture,3,354,2026-Semester-2,B
+355,355,Ishaan Sharma,ishaan.sharma.355@demo.kdb,15,CS215,Discrete Mathematics,4,355,2026-Semester-2,A
+356,356,Sara Singh,sara.singh.356@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,356,2026-Semester-2,C
+357,357,Vivaan Verma,vivaan.verma.357@demo.kdb,17,CS217,Linux Kernel and File Systems,4,357,2026-Semester-2,B+
+358,358,Myra Gupta,myra.gupta.358@demo.kdb,18,CS218,Transaction Processing Internals,3,358,2026-Semester-2,A
+359,359,Rohan Khan,rohan.khan.359@demo.kdb,19,CS219,Information Retrieval and Indexing,3,359,2026-Semester-2,A+
+360,360,Priya Joshi,priya.joshi.360@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,360,2026-Semester-2,B
+361,361,Arjun Kapoor,arjun.kapoor.361@demo.kdb,1,CS201,Database Systems,4,361,2025-Semester-1,A+
+362,362,Kavya Patel,kavya.patel.362@demo.kdb,2,CS202,Operating Systems,4,362,2025-Semester-1,A
+363,363,Aditya Reddy,aditya.reddy.363@demo.kdb,3,CS203,Computer Networks,3,363,2025-Semester-1,B+
+364,364,Neha Nair,neha.nair.364@demo.kdb,4,CS204,System Design,3,364,2025-Semester-1,B
+365,365,Vikram Iyer,vikram.iyer.365@demo.kdb,5,CS205,Data Structures and Algorithms,4,365,2025-Semester-1,A
+366,366,Pooja Chauhan,pooja.chauhan.366@demo.kdb,6,CS206,Computer Organization and Architecture,4,366,2025-Semester-1,C
+367,367,Siddharth Malhotra,siddharth.malhotra.367@demo.kdb,7,CS207,Theory of Computation,3,367,2025-Semester-1,B+
+368,368,Riya Bhatia,riya.bhatia.368@demo.kdb,8,CS208,Compiler Design,4,368,2025-Semester-1,A
+369,369,Karan Agarwal,karan.agarwal.369@demo.kdb,9,CS209,Software Engineering,3,369,2025-Semester-1,A+
+370,370,Anjali Bansal,anjali.bansal.370@demo.kdb,10,CS210,Artificial Intelligence,4,370,2025-Semester-1,B
+371,371,Nikhil Saxena,nikhil.saxena.371@demo.kdb,11,CS211,Machine Learning Foundations,4,371,2025-Semester-1,A+
+372,372,Shruti Tiwari,shruti.tiwari.372@demo.kdb,12,CS212,Distributed Systems,4,372,2025-Semester-1,A
+373,373,Pranav Pandey,pranav.pandey.373@demo.kdb,13,CS213,Cryptography and Network Security,3,373,2025-Semester-1,B+
+374,374,Meera Mishra,meera.mishra.374@demo.kdb,14,CS214,Cloud Computing Architecture,3,374,2025-Semester-1,B
+375,375,Harsh Rathore,harsh.rathore.375@demo.kdb,15,CS215,Discrete Mathematics,4,375,2025-Semester-1,A
+376,376,Tanvi Rawat,tanvi.rawat.376@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,376,2025-Semester-1,C
+377,377,Yash Negi,yash.negi.377@demo.kdb,17,CS217,Linux Kernel and File Systems,4,377,2025-Semester-1,B+
+378,378,Nisha Bisht,nisha.bisht.378@demo.kdb,18,CS218,Transaction Processing Internals,3,378,2025-Semester-1,A
+379,379,Dev Uniyal,dev.uniyal.379@demo.kdb,19,CS219,Information Retrieval and Indexing,3,379,2025-Semester-1,A+
+380,380,Sneha Nautiyal,sneha.nautiyal.380@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,380,2025-Semester-1,B
+381,381,Aryan Arora,aryan.arora.381@demo.kdb,1,CS201,Database Systems,4,381,2025-Semester-2,A+
+382,382,Kritika Khanna,kritika.khanna.382@demo.kdb,2,CS202,Operating Systems,4,382,2025-Semester-2,A
+383,383,Varun Chopra,varun.chopra.383@demo.kdb,3,CS203,Computer Networks,3,383,2025-Semester-2,B+
+384,384,Aditi Mehta,aditi.mehta.384@demo.kdb,4,CS204,System Design,3,384,2025-Semester-2,B
+385,385,Rahul Sharma,rahul.sharma.385@demo.kdb,5,CS205,Data Structures and Algorithms,4,385,2025-Semester-2,A
+386,386,Sakshi Singh,sakshi.singh.386@demo.kdb,6,CS206,Computer Organization and Architecture,4,386,2025-Semester-2,C
+387,387,Manish Verma,manish.verma.387@demo.kdb,7,CS207,Theory of Computation,3,387,2025-Semester-2,B+
+388,388,Divya Gupta,divya.gupta.388@demo.kdb,8,CS208,Compiler Design,4,388,2025-Semester-2,A
+389,389,Gaurav Khan,gaurav.khan.389@demo.kdb,9,CS209,Software Engineering,3,389,2025-Semester-2,A+
+390,390,Swati Joshi,swati.joshi.390@demo.kdb,10,CS210,Artificial Intelligence,4,390,2025-Semester-2,B
+391,391,Akash Kapoor,akash.kapoor.391@demo.kdb,11,CS211,Machine Learning Foundations,4,391,2025-Semester-2,A+
+392,392,Pallavi Patel,pallavi.patel.392@demo.kdb,12,CS212,Distributed Systems,4,392,2025-Semester-2,A
+393,393,Tushar Reddy,tushar.reddy.393@demo.kdb,13,CS213,Cryptography and Network Security,3,393,2025-Semester-2,B+
+394,394,Simran Nair,simran.nair.394@demo.kdb,14,CS214,Cloud Computing Architecture,3,394,2025-Semester-2,B
+395,395,Mayank Iyer,mayank.iyer.395@demo.kdb,15,CS215,Discrete Mathematics,4,395,2025-Semester-2,A
+396,396,Payal Chauhan,payal.chauhan.396@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,396,2025-Semester-2,C
+397,397,Deepak Malhotra,deepak.malhotra.397@demo.kdb,17,CS217,Linux Kernel and File Systems,4,397,2025-Semester-2,B+
+398,398,Bhavna Bhatia,bhavna.bhatia.398@demo.kdb,18,CS218,Transaction Processing Internals,3,398,2025-Semester-2,A
+399,399,Ritvik Agarwal,ritvik.agarwal.399@demo.kdb,19,CS219,Information Retrieval and Indexing,3,399,2025-Semester-2,A+
+400,400,Nandini Bansal,nandini.bansal.400@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,400,2025-Semester-2,B
+401,401,Aarav Tiwari,aarav.tiwari.401@demo.kdb,1,CS201,Database Systems,4,401,2026-Semester-1,A+
+402,402,Diya Pandey,diya.pandey.402@demo.kdb,2,CS202,Operating Systems,4,402,2026-Semester-1,A
+403,403,Kabir Mishra,kabir.mishra.403@demo.kdb,3,CS203,Computer Networks,3,403,2026-Semester-1,B+
+404,404,Anaya Rathore,anaya.rathore.404@demo.kdb,4,CS204,System Design,3,404,2026-Semester-1,B
+405,405,Ishaan Rawat,ishaan.rawat.405@demo.kdb,5,CS205,Data Structures and Algorithms,4,405,2026-Semester-1,A
+406,406,Sara Negi,sara.negi.406@demo.kdb,6,CS206,Computer Organization and Architecture,4,406,2026-Semester-1,C
+407,407,Vivaan Bisht,vivaan.bisht.407@demo.kdb,7,CS207,Theory of Computation,3,407,2026-Semester-1,B+
+408,408,Myra Uniyal,myra.uniyal.408@demo.kdb,8,CS208,Compiler Design,4,408,2026-Semester-1,A
+409,409,Rohan Nautiyal,rohan.nautiyal.409@demo.kdb,9,CS209,Software Engineering,3,409,2026-Semester-1,A+
+410,410,Priya Arora,priya.arora.410@demo.kdb,10,CS210,Artificial Intelligence,4,410,2026-Semester-1,B
+411,411,Arjun Khanna,arjun.khanna.411@demo.kdb,11,CS211,Machine Learning Foundations,4,411,2026-Semester-1,A+
+412,412,Kavya Chopra,kavya.chopra.412@demo.kdb,12,CS212,Distributed Systems,4,412,2026-Semester-1,A
+413,413,Aditya Mehta,aditya.mehta.413@demo.kdb,13,CS213,Cryptography and Network Security,3,413,2026-Semester-1,B+
+414,414,Neha Sharma,neha.sharma.414@demo.kdb,14,CS214,Cloud Computing Architecture,3,414,2026-Semester-1,B
+415,415,Vikram Singh,vikram.singh.415@demo.kdb,15,CS215,Discrete Mathematics,4,415,2026-Semester-1,A
+416,416,Pooja Verma,pooja.verma.416@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,416,2026-Semester-1,C
+417,417,Siddharth Gupta,siddharth.gupta.417@demo.kdb,17,CS217,Linux Kernel and File Systems,4,417,2026-Semester-1,B+
+418,418,Riya Khan,riya.khan.418@demo.kdb,18,CS218,Transaction Processing Internals,3,418,2026-Semester-1,A
+419,419,Karan Joshi,karan.joshi.419@demo.kdb,19,CS219,Information Retrieval and Indexing,3,419,2026-Semester-1,A+
+420,420,Anjali Kapoor,anjali.kapoor.420@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,420,2026-Semester-1,B
+421,421,Nikhil Patel,nikhil.patel.421@demo.kdb,1,CS201,Database Systems,4,421,2026-Semester-2,A+
+422,422,Shruti Reddy,shruti.reddy.422@demo.kdb,2,CS202,Operating Systems,4,422,2026-Semester-2,A
+423,423,Pranav Nair,pranav.nair.423@demo.kdb,3,CS203,Computer Networks,3,423,2026-Semester-2,B+
+424,424,Meera Iyer,meera.iyer.424@demo.kdb,4,CS204,System Design,3,424,2026-Semester-2,B
+425,425,Harsh Chauhan,harsh.chauhan.425@demo.kdb,5,CS205,Data Structures and Algorithms,4,425,2026-Semester-2,A
+426,426,Tanvi Malhotra,tanvi.malhotra.426@demo.kdb,6,CS206,Computer Organization and Architecture,4,426,2026-Semester-2,C
+427,427,Yash Bhatia,yash.bhatia.427@demo.kdb,7,CS207,Theory of Computation,3,427,2026-Semester-2,B+
+428,428,Nisha Agarwal,nisha.agarwal.428@demo.kdb,8,CS208,Compiler Design,4,428,2026-Semester-2,A
+429,429,Dev Bansal,dev.bansal.429@demo.kdb,9,CS209,Software Engineering,3,429,2026-Semester-2,A+
+430,430,Sneha Saxena,sneha.saxena.430@demo.kdb,10,CS210,Artificial Intelligence,4,430,2026-Semester-2,B
+431,431,Aryan Tiwari,aryan.tiwari.431@demo.kdb,11,CS211,Machine Learning Foundations,4,431,2026-Semester-2,A+
+432,432,Kritika Pandey,kritika.pandey.432@demo.kdb,12,CS212,Distributed Systems,4,432,2026-Semester-2,A
+433,433,Varun Mishra,varun.mishra.433@demo.kdb,13,CS213,Cryptography and Network Security,3,433,2026-Semester-2,B+
+434,434,Aditi Rathore,aditi.rathore.434@demo.kdb,14,CS214,Cloud Computing Architecture,3,434,2026-Semester-2,B
+435,435,Rahul Rawat,rahul.rawat.435@demo.kdb,15,CS215,Discrete Mathematics,4,435,2026-Semester-2,A
+436,436,Sakshi Negi,sakshi.negi.436@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,436,2026-Semester-2,C
+437,437,Manish Bisht,manish.bisht.437@demo.kdb,17,CS217,Linux Kernel and File Systems,4,437,2026-Semester-2,B+
+438,438,Divya Uniyal,divya.uniyal.438@demo.kdb,18,CS218,Transaction Processing Internals,3,438,2026-Semester-2,A
+439,439,Gaurav Nautiyal,gaurav.nautiyal.439@demo.kdb,19,CS219,Information Retrieval and Indexing,3,439,2026-Semester-2,A+
+440,440,Swati Arora,swati.arora.440@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,440,2026-Semester-2,B
+441,441,Akash Khanna,akash.khanna.441@demo.kdb,1,CS201,Database Systems,4,441,2025-Semester-1,A+
+442,442,Pallavi Chopra,pallavi.chopra.442@demo.kdb,2,CS202,Operating Systems,4,442,2025-Semester-1,A
+443,443,Tushar Mehta,tushar.mehta.443@demo.kdb,3,CS203,Computer Networks,3,443,2025-Semester-1,B+
+444,444,Simran Sharma,simran.sharma.444@demo.kdb,4,CS204,System Design,3,444,2025-Semester-1,B
+445,445,Mayank Singh,mayank.singh.445@demo.kdb,5,CS205,Data Structures and Algorithms,4,445,2025-Semester-1,A
+446,446,Payal Verma,payal.verma.446@demo.kdb,6,CS206,Computer Organization and Architecture,4,446,2025-Semester-1,C
+447,447,Deepak Gupta,deepak.gupta.447@demo.kdb,7,CS207,Theory of Computation,3,447,2025-Semester-1,B+
+448,448,Bhavna Khan,bhavna.khan.448@demo.kdb,8,CS208,Compiler Design,4,448,2025-Semester-1,A
+449,449,Ritvik Joshi,ritvik.joshi.449@demo.kdb,9,CS209,Software Engineering,3,449,2025-Semester-1,A+
+450,450,Nandini Kapoor,nandini.kapoor.450@demo.kdb,10,CS210,Artificial Intelligence,4,450,2025-Semester-1,B
+451,451,Aarav Reddy,aarav.reddy.451@demo.kdb,11,CS211,Machine Learning Foundations,4,451,2025-Semester-1,A+
+452,452,Diya Nair,diya.nair.452@demo.kdb,12,CS212,Distributed Systems,4,452,2025-Semester-1,A
+453,453,Kabir Iyer,kabir.iyer.453@demo.kdb,13,CS213,Cryptography and Network Security,3,453,2025-Semester-1,B+
+454,454,Anaya Chauhan,anaya.chauhan.454@demo.kdb,14,CS214,Cloud Computing Architecture,3,454,2025-Semester-1,B
+455,455,Ishaan Malhotra,ishaan.malhotra.455@demo.kdb,15,CS215,Discrete Mathematics,4,455,2025-Semester-1,A
+456,456,Sara Bhatia,sara.bhatia.456@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,456,2025-Semester-1,C
+457,457,Vivaan Agarwal,vivaan.agarwal.457@demo.kdb,17,CS217,Linux Kernel and File Systems,4,457,2025-Semester-1,B+
+458,458,Myra Bansal,myra.bansal.458@demo.kdb,18,CS218,Transaction Processing Internals,3,458,2025-Semester-1,A
+459,459,Rohan Saxena,rohan.saxena.459@demo.kdb,19,CS219,Information Retrieval and Indexing,3,459,2025-Semester-1,A+
+460,460,Priya Tiwari,priya.tiwari.460@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,460,2025-Semester-1,B
+461,461,Arjun Pandey,arjun.pandey.461@demo.kdb,1,CS201,Database Systems,4,461,2025-Semester-2,A+
+462,462,Kavya Mishra,kavya.mishra.462@demo.kdb,2,CS202,Operating Systems,4,462,2025-Semester-2,A
+463,463,Aditya Rathore,aditya.rathore.463@demo.kdb,3,CS203,Computer Networks,3,463,2025-Semester-2,B+
+464,464,Neha Rawat,neha.rawat.464@demo.kdb,4,CS204,System Design,3,464,2025-Semester-2,B
+465,465,Vikram Negi,vikram.negi.465@demo.kdb,5,CS205,Data Structures and Algorithms,4,465,2025-Semester-2,A
+466,466,Pooja Bisht,pooja.bisht.466@demo.kdb,6,CS206,Computer Organization and Architecture,4,466,2025-Semester-2,C
+467,467,Siddharth Uniyal,siddharth.uniyal.467@demo.kdb,7,CS207,Theory of Computation,3,467,2025-Semester-2,B+
+468,468,Riya Nautiyal,riya.nautiyal.468@demo.kdb,8,CS208,Compiler Design,4,468,2025-Semester-2,A
+469,469,Karan Arora,karan.arora.469@demo.kdb,9,CS209,Software Engineering,3,469,2025-Semester-2,A+
+470,470,Anjali Khanna,anjali.khanna.470@demo.kdb,10,CS210,Artificial Intelligence,4,470,2025-Semester-2,B
+471,471,Nikhil Chopra,nikhil.chopra.471@demo.kdb,11,CS211,Machine Learning Foundations,4,471,2025-Semester-2,A+
+472,472,Shruti Mehta,shruti.mehta.472@demo.kdb,12,CS212,Distributed Systems,4,472,2025-Semester-2,A
+473,473,Pranav Sharma,pranav.sharma.473@demo.kdb,13,CS213,Cryptography and Network Security,3,473,2025-Semester-2,B+
+474,474,Meera Singh,meera.singh.474@demo.kdb,14,CS214,Cloud Computing Architecture,3,474,2025-Semester-2,B
+475,475,Harsh Verma,harsh.verma.475@demo.kdb,15,CS215,Discrete Mathematics,4,475,2025-Semester-2,A
+476,476,Tanvi Gupta,tanvi.gupta.476@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,476,2025-Semester-2,C
+477,477,Yash Khan,yash.khan.477@demo.kdb,17,CS217,Linux Kernel and File Systems,4,477,2025-Semester-2,B+
+478,478,Nisha Joshi,nisha.joshi.478@demo.kdb,18,CS218,Transaction Processing Internals,3,478,2025-Semester-2,A
+479,479,Dev Kapoor,dev.kapoor.479@demo.kdb,19,CS219,Information Retrieval and Indexing,3,479,2025-Semester-2,A+
+480,480,Sneha Patel,sneha.patel.480@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,480,2025-Semester-2,B
+481,481,Aryan Reddy,aryan.reddy.481@demo.kdb,1,CS201,Database Systems,4,481,2026-Semester-1,A+
+482,482,Kritika Nair,kritika.nair.482@demo.kdb,2,CS202,Operating Systems,4,482,2026-Semester-1,A
+483,483,Varun Iyer,varun.iyer.483@demo.kdb,3,CS203,Computer Networks,3,483,2026-Semester-1,B+
+484,484,Aditi Chauhan,aditi.chauhan.484@demo.kdb,4,CS204,System Design,3,484,2026-Semester-1,B
+485,485,Rahul Malhotra,rahul.malhotra.485@demo.kdb,5,CS205,Data Structures and Algorithms,4,485,2026-Semester-1,A
+486,486,Sakshi Bhatia,sakshi.bhatia.486@demo.kdb,6,CS206,Computer Organization and Architecture,4,486,2026-Semester-1,C
+487,487,Manish Agarwal,manish.agarwal.487@demo.kdb,7,CS207,Theory of Computation,3,487,2026-Semester-1,B+
+488,488,Divya Bansal,divya.bansal.488@demo.kdb,8,CS208,Compiler Design,4,488,2026-Semester-1,A
+489,489,Gaurav Saxena,gaurav.saxena.489@demo.kdb,9,CS209,Software Engineering,3,489,2026-Semester-1,A+
+490,490,Swati Tiwari,swati.tiwari.490@demo.kdb,10,CS210,Artificial Intelligence,4,490,2026-Semester-1,B
+491,491,Akash Pandey,akash.pandey.491@demo.kdb,11,CS211,Machine Learning Foundations,4,491,2026-Semester-1,A+
+492,492,Pallavi Mishra,pallavi.mishra.492@demo.kdb,12,CS212,Distributed Systems,4,492,2026-Semester-1,A
+493,493,Tushar Rathore,tushar.rathore.493@demo.kdb,13,CS213,Cryptography and Network Security,3,493,2026-Semester-1,B+
+494,494,Simran Rawat,simran.rawat.494@demo.kdb,14,CS214,Cloud Computing Architecture,3,494,2026-Semester-1,B
+495,495,Mayank Negi,mayank.negi.495@demo.kdb,15,CS215,Discrete Mathematics,4,495,2026-Semester-1,A
+496,496,Payal Bisht,payal.bisht.496@demo.kdb,16,CS216,Object-Oriented Programming in Java,4,496,2026-Semester-1,C
+497,497,Deepak Uniyal,deepak.uniyal.497@demo.kdb,17,CS217,Linux Kernel and File Systems,4,497,2026-Semester-1,B+
+498,498,Bhavna Nautiyal,bhavna.nautiyal.498@demo.kdb,18,CS218,Transaction Processing Internals,3,498,2026-Semester-1,A
+499,499,Ritvik Arora,ritvik.arora.499@demo.kdb,19,CS219,Information Retrieval and Indexing,3,499,2026-Semester-1,A+
+500,500,Nandini Khanna,nandini.khanna.500@demo.kdb,20,CS220,Parallel and Concurrent Programming,4,500,2026-Semester-1,B
+501,501,Worker Demo 1793715966961 W4 #1,worker.demo.1793715966961.w4.001@bench.kernel,21,WDEMO-1793715966961-W4-01,Worker Demo 1793715966961 W4 #1 Course,3,501,2026-WORKER-DEMO,A
+502,502,Worker Demo 1793715966961 W2 #1,worker.demo.1793715966961.w2.001@bench.kernel,22,WDEMO-1793715966961-W2-01,Worker Demo 1793715966961 W2 #1 Course,3,502,2026-WORKER-DEMO,A
+503,503,Worker Demo 1793715966961 W1 #1,worker.demo.1793715966961.w1.001@bench.kernel,23,WDEMO-1793715966961-W1-01,Worker Demo 1793715966961 W1 #1 Course,3,503,2026-WORKER-DEMO,A
+504,504,Worker Demo 1793715966961 W3 #1,worker.demo.1793715966961.w3.001@bench.kernel,24,WDEMO-1793715966961-W3-01,Worker Demo 1793715966961 W3 #1 Course,3,504,2026-WORKER-DEMO,A
+505,505,Worker Demo 1793715966961 W1 #2,worker.demo.1793715966961.w1.002@bench.kernel,25,WDEMO-1793715966961-W1-02,Worker Demo 1793715966961 W1 #2 Course,3,505,2026-WORKER-DEMO,A
+506,506,Worker Demo 1793715966961 W3 #2,worker.demo.1793715966961.w3.002@bench.kernel,26,WDEMO-1793715966961-W3-02,Worker Demo 1793715966961 W3 #2 Course,3,506,2026-WORKER-DEMO,A
+507,507,Worker Demo 1793715966961 W2 #2,worker.demo.1793715966961.w2.002@bench.kernel,27,WDEMO-1793715966961-W2-02,Worker Demo 1793715966961 W2 #2 Course,3,507,2026-WORKER-DEMO,A
+508,508,Worker Demo 1793715966961 W4 #2,worker.demo.1793715966961.w4.002@bench.kernel,28,WDEMO-1793715966961-W4-02,Worker Demo 1793715966961 W4 #2 Course,3,508,2026-WORKER-DEMO,A
+509,509,Worker Demo 1793715966961 W1 #3,worker.demo.1793715966961.w1.003@bench.kernel,29,WDEMO-1793715966961-W1-03,Worker Demo 1793715966961 W1 #3 Course,3,509,2026-WORKER-DEMO,A
+510,510,Worker Demo 1793715966961 W3 #3,worker.demo.1793715966961.w3.003@bench.kernel,30,WDEMO-1793715966961-W3-03,Worker Demo 1793715966961 W3 #3 Course,3,510,2026-WORKER-DEMO,A
+511,511,Worker Demo 1793715966961 W4 #3,worker.demo.1793715966961.w4.003@bench.kernel,31,WDEMO-1793715966961-W4-03,Worker Demo 1793715966961 W4 #3 Course,3,511,2026-WORKER-DEMO,A
+512,512,Worker Demo 1793715966961 W2 #3,worker.demo.1793715966961.w2.003@bench.kernel,32,WDEMO-1793715966961-W2-03,Worker Demo 1793715966961 W2 #3 Course,3,512,2026-WORKER-DEMO,A
+513,513,Worker Demo 1793715966961 W3 #4,worker.demo.1793715966961.w3.004@bench.kernel,33,WDEMO-1793715966961-W3-04,Worker Demo 1793715966961 W3 #4 Course,3,513,2026-WORKER-DEMO,A
+514,514,Worker Demo 1793715966961 W1 #4,worker.demo.1793715966961.w1.004@bench.kernel,34,WDEMO-1793715966961-W1-04,Worker Demo 1793715966961 W1 #4 Course,3,514,2026-WORKER-DEMO,A
+515,515,Worker Demo 1793715966961 W2 #4,worker.demo.1793715966961.w2.004@bench.kernel,35,WDEMO-1793715966961-W2-04,Worker Demo 1793715966961 W2 #4 Course,3,515,2026-WORKER-DEMO,A
+516,516,Worker Demo 1793715966961 W4 #4,worker.demo.1793715966961.w4.004@bench.kernel,36,WDEMO-1793715966961-W4-04,Worker Demo 1793715966961 W4 #4 Course,3,516,2026-WORKER-DEMO,A
+517,517,Worker Demo 1793715966961 W2 #5,worker.demo.1793715966961.w2.005@bench.kernel,37,WDEMO-1793715966961-W2-05,Worker Demo 1793715966961 W2 #5 Course,3,517,2026-WORKER-DEMO,A
+518,518,Worker Demo 1793715966961 W1 #5,worker.demo.1793715966961.w1.005@bench.kernel,38,WDEMO-1793715966961-W1-05,Worker Demo 1793715966961 W1 #5 Course,3,518,2026-WORKER-DEMO,A
+519,519,Worker Demo 1793715966961 W3 #5,worker.demo.1793715966961.w3.005@bench.kernel,39,WDEMO-1793715966961-W3-05,Worker Demo 1793715966961 W3 #5 Course,3,519,2026-WORKER-DEMO,A
+520,520,Worker Demo 1793715966961 W4 #5,worker.demo.1793715966961.w4.005@bench.kernel,40,WDEMO-1793715966961-W4-05,Worker Demo 1793715966961 W4 #5 Course,3,520,2026-WORKER-DEMO,A
+521,521,Worker Demo 1793715966961 W2 #6,worker.demo.1793715966961.w2.006@bench.kernel,41,WDEMO-1793715966961-W2-06,Worker Demo 1793715966961 W2 #6 Course,3,521,2026-WORKER-DEMO,A
+522,522,Worker Demo 1793715966961 W4 #6,worker.demo.1793715966961.w4.006@bench.kernel,42,WDEMO-1793715966961-W4-06,Worker Demo 1793715966961 W4 #6 Course,3,522,2026-WORKER-DEMO,A
+523,523,Worker Demo 1793715966961 W1 #6,worker.demo.1793715966961.w1.006@bench.kernel,43,WDEMO-1793715966961-W1-06,Worker Demo 1793715966961 W1 #6 Course,3,523,2026-WORKER-DEMO,A
+524,524,Worker Demo 1793715966961 W3 #6,worker.demo.1793715966961.w3.006@bench.kernel,44,WDEMO-1793715966961-W3-06,Worker Demo 1793715966961 W3 #6 Course,3,524,2026-WORKER-DEMO,A
+525,525,Worker Demo 1793715966961 W2 #7,worker.demo.1793715966961.w2.007@bench.kernel,45,WDEMO-1793715966961-W2-07,Worker Demo 1793715966961 W2 #7 Course,3,525,2026-WORKER-DEMO,A
+526,526,Worker Demo 1793715966961 W1 #7,worker.demo.1793715966961.w1.007@bench.kernel,46,WDEMO-1793715966961-W1-07,Worker Demo 1793715966961 W1 #7 Course,3,526,2026-WORKER-DEMO,A
+527,527,Worker Demo 1793715966961 W3 #7,worker.demo.1793715966961.w3.007@bench.kernel,47,WDEMO-1793715966961-W3-07,Worker Demo 1793715966961 W3 #7 Course,3,527,2026-WORKER-DEMO,A
+528,528,Worker Demo 1793715966961 W4 #7,worker.demo.1793715966961.w4.007@bench.kernel,48,WDEMO-1793715966961-W4-07,Worker Demo 1793715966961 W4 #7 Course,3,528,2026-WORKER-DEMO,A
+529,529,Worker Demo 1793715966961 W1 #8,worker.demo.1793715966961.w1.008@bench.kernel,49,WDEMO-1793715966961-W1-08,Worker Demo 1793715966961 W1 #8 Course,3,529,2026-WORKER-DEMO,A
+530,530,Worker Demo 1793715966961 W2 #8,worker.demo.1793715966961.w2.008@bench.kernel,50,WDEMO-1793715966961-W2-08,Worker Demo 1793715966961 W2 #8 Course,3,530,2026-WORKER-DEMO,A
+531,531,Worker Demo 1793715966961 W3 #8,worker.demo.1793715966961.w3.008@bench.kernel,51,WDEMO-1793715966961-W3-08,Worker Demo 1793715966961 W3 #8 Course,3,531,2026-WORKER-DEMO,A
+532,532,Worker Demo 1793715966961 W4 #8,worker.demo.1793715966961.w4.008@bench.kernel,52,WDEMO-1793715966961-W4-08,Worker Demo 1793715966961 W4 #8 Course,3,532,2026-WORKER-DEMO,A
+533,533,Worker Demo 1793715966961 W1 #9,worker.demo.1793715966961.w1.009@bench.kernel,53,WDEMO-1793715966961-W1-09,Worker Demo 1793715966961 W1 #9 Course,3,533,2026-WORKER-DEMO,A
+534,534,Worker Demo 1793715966961 W4 #9,worker.demo.1793715966961.w4.009@bench.kernel,54,WDEMO-1793715966961-W4-09,Worker Demo 1793715966961 W4 #9 Course,3,534,2026-WORKER-DEMO,A
+535,535,Worker Demo 1793715966961 W3 #9,worker.demo.1793715966961.w3.009@bench.kernel,55,WDEMO-1793715966961-W3-09,Worker Demo 1793715966961 W3 #9 Course,3,535,2026-WORKER-DEMO,A
+536,536,Worker Demo 1793715966961 W2 #9,worker.demo.1793715966961.w2.009@bench.kernel,56,WDEMO-1793715966961-W2-09,Worker Demo 1793715966961 W2 #9 Course,3,536,2026-WORKER-DEMO,A
+537,537,Worker Demo 1793715966961 W4 #10,worker.demo.1793715966961.w4.010@bench.kernel,57,WDEMO-1793715966961-W4-10,Worker Demo 1793715966961 W4 #10 Course,3,537,2026-WORKER-DEMO,A
+538,538,Worker Demo 1793715966961 W3 #10,worker.demo.1793715966961.w3.010@bench.kernel,58,WDEMO-1793715966961-W3-10,Worker Demo 1793715966961 W3 #10 Course,3,538,2026-WORKER-DEMO,A
+539,539,Worker Demo 1793715966961 W1 #10,worker.demo.1793715966961.w1.010@bench.kernel,59,WDEMO-1793715966961-W1-10,Worker Demo 1793715966961 W1 #10 Course,3,539,2026-WORKER-DEMO,A
+540,540,Worker Demo 1793715966961 W2 #10,worker.demo.1793715966961.w2.010@bench.kernel,60,WDEMO-1793715966961-W2-10,Worker Demo 1793715966961 W2 #10 Course,3,540,2026-WORKER-DEMO,A
+541,541,Worker Demo 1793715966961 W4 #11,worker.demo.1793715966961.w4.011@bench.kernel,61,WDEMO-1793715966961-W4-11,Worker Demo 1793715966961 W4 #11 Course,3,541,2026-WORKER-DEMO,A
+542,542,Worker Demo 1793715966961 W1 #11,worker.demo.1793715966961.w1.011@bench.kernel,62,WDEMO-1793715966961-W1-11,Worker Demo 1793715966961 W1 #11 Course,3,542,2026-WORKER-DEMO,A
+543,543,Worker Demo 1793715966961 W2 #11,worker.demo.1793715966961.w2.011@bench.kernel,63,WDEMO-1793715966961-W2-11,Worker Demo 1793715966961 W2 #11 Course,3,543,2026-WORKER-DEMO,A
+544,544,Worker Demo 1793715966961 W3 #11,worker.demo.1793715966961.w3.011@bench.kernel,64,WDEMO-1793715966961-W3-11,Worker Demo 1793715966961 W3 #11 Course,3,544,2026-WORKER-DEMO,A
+545,545,Worker Demo 1793715966961 W2 #12,worker.demo.1793715966961.w2.012@bench.kernel,65,WDEMO-1793715966961-W2-12,Worker Demo 1793715966961 W2 #12 Course,3,545,2026-WORKER-DEMO,A
+546,546,Worker Demo 1793715966961 W1 #12,worker.demo.1793715966961.w1.012@bench.kernel,66,WDEMO-1793715966961-W1-12,Worker Demo 1793715966961 W1 #12 Course,3,546,2026-WORKER-DEMO,A
+547,547,Worker Demo 1793715966961 W4 #12,worker.demo.1793715966961.w4.012@bench.kernel,67,WDEMO-1793715966961-W4-12,Worker Demo 1793715966961 W4 #12 Course,3,547,2026-WORKER-DEMO,A
+548,548,Worker Demo 1793715966961 W3 #12,worker.demo.1793715966961.w3.012@bench.kernel,68,WDEMO-1793715966961-W3-12,Worker Demo 1793715966961 W3 #12 Course,3,548,2026-WORKER-DEMO,A
+549,549,Worker Demo 1793715966961 W4 #13,worker.demo.1793715966961.w4.013@bench.kernel,69,WDEMO-1793715966961-W4-13,Worker Demo 1793715966961 W4 #13 Course,3,549,2026-WORKER-DEMO,A
+550,550,Worker Demo 1793715966961 W1 #13,worker.demo.1793715966961.w1.013@bench.kernel,70,WDEMO-1793715966961-W1-13,Worker Demo 1793715966961 W1 #13 Course,3,550,2026-WORKER-DEMO,A
+551,551,Worker Demo 1793715966961 W3 #13,worker.demo.1793715966961.w3.013@bench.kernel,71,WDEMO-1793715966961-W3-13,Worker Demo 1793715966961 W3 #13 Course,3,551,2026-WORKER-DEMO,A
+552,552,Worker Demo 1793715966961 W2 #13,worker.demo.1793715966961.w2.013@bench.kernel,72,WDEMO-1793715966961-W2-13,Worker Demo 1793715966961 W2 #13 Course,3,552,2026-WORKER-DEMO,A
+553,553,Worker Demo 1793715966961 W1 #14,worker.demo.1793715966961.w1.014@bench.kernel,73,WDEMO-1793715966961-W1-14,Worker Demo 1793715966961 W1 #14 Course,3,553,2026-WORKER-DEMO,A
+554,554,Worker Demo 1793715966961 W3 #14,worker.demo.1793715966961.w3.014@bench.kernel,74,WDEMO-1793715966961-W3-14,Worker Demo 1793715966961 W3 #14 Course,3,554,2026-WORKER-DEMO,A
+555,555,Worker Demo 1793715966961 W4 #14,worker.demo.1793715966961.w4.014@bench.kernel,75,WDEMO-1793715966961-W4-14,Worker Demo 1793715966961 W4 #14 Course,3,555,2026-WORKER-DEMO,A
+556,556,Worker Demo 1793715966961 W2 #14,worker.demo.1793715966961.w2.014@bench.kernel,76,WDEMO-1793715966961-W2-14,Worker Demo 1793715966961 W2 #14 Course,3,556,2026-WORKER-DEMO,A
+557,557,Worker Demo 1793715966961 W2 #15,worker.demo.1793715966961.w2.015@bench.kernel,77,WDEMO-1793715966961-W2-15,Worker Demo 1793715966961 W2 #15 Course,3,557,2026-WORKER-DEMO,A
+558,558,Worker Demo 1793715966961 W4 #15,worker.demo.1793715966961.w4.015@bench.kernel,78,WDEMO-1793715966961-W4-15,Worker Demo 1793715966961 W4 #15 Course,3,558,2026-WORKER-DEMO,A
+559,559,Worker Demo 1793715966961 W1 #15,worker.demo.1793715966961.w1.015@bench.kernel,79,WDEMO-1793715966961-W1-15,Worker Demo 1793715966961 W1 #15 Course,3,559,2026-WORKER-DEMO,A
+560,560,Worker Demo 1793715966961 W3 #15,worker.demo.1793715966961.w3.015@bench.kernel,80,WDEMO-1793715966961-W3-15,Worker Demo 1793715966961 W3 #15 Course,3,560,2026-WORKER-DEMO,A
+561,561,ACID Demo Student 716014791,acid.demo.716014791@kernel.local,81,AC716014791,ACID Demo Course 716014791,3,561,2026-ACID-Lab,A

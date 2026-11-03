@@ -1,0 +1,97 @@
+/* Shared dark theme. Explicit cell styles prevent white-on-white JavaFX tables. */
+.root {
+    -fx-base: #0b1120;
+    -fx-background: #0b1120;
+    -fx-control-inner-background: #101a2c;
+    -fx-control-inner-background-alt: #131f34;
+    -fx-text-background-color: #e2e8f0;
+    -fx-text-fill: #e2e8f0;
+    -fx-accent: #2459a9;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-font-family: "Segoe UI";
+}
+.label { -fx-text-fill: #e2e8f0; }
+.text-field, .text-area, .text-area .content {
+    -fx-control-inner-background: #08101f;
+    -fx-background-color: #08101f;
+    -fx-text-fill: #e2e8f0;
+    -fx-prompt-text-fill: #7d8ca6;
+    -fx-highlight-fill: #2459a9;
+    -fx-highlight-text-fill: white;
+    -fx-border-color: #2b3a53;
+}
+.combo-box-base {
+    -fx-background-color: #101a2c;
+    -fx-border-color: #2b3a53;
+    -fx-text-fill: #e2e8f0;
+}
+.combo-box .list-cell { -fx-background-color: #101a2c; -fx-text-fill: #e2e8f0; }
+.combo-box-popup .list-view { -fx-background-color: #101a2c; -fx-control-inner-background: #101a2c; }
+.combo-box-popup .list-cell { -fx-background-color: #101a2c; -fx-text-fill: #e2e8f0; }
+.combo-box-popup .list-cell:filled:selected, .combo-box-popup .list-cell:filled:hover { -fx-background-color: #2459a9; -fx-text-fill: white; }
+.table-view, .kerneldb-table {
+    -fx-background-color: #101a2c;
+    -fx-control-inner-background: #101a2c;
+    -fx-control-inner-background-alt: #131f34;
+    -fx-table-cell-border-color: #26364f;
+    -fx-table-header-border-color: #26364f;
+    -fx-padding: 1;
+    -fx-selection-bar: #2459a9;
+    -fx-selection-bar-non-focused: #1d426f;
+}
+.table-view .column-header-background, .table-view .nested-column-header, .table-view .filler {
+    -fx-background-color: #17243a;
+    -fx-border-color: #26364f;
+}
+.table-view .column-header, .table-view .column-header .label {
+    -fx-background-color: #17243a;
+    -fx-text-fill: #f1f5f9;
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+    -fx-padding: 7 6 7 6;
+}
+.table-view .table-row-cell {
+    -fx-background-color: #101a2c;
+    -fx-text-background-color: #e2e8f0;
+    -fx-cell-size: 30px;
+    -fx-border-color: transparent transparent #26364f transparent;
+}
+.table-view .table-row-cell:odd { -fx-background-color: #131f34; }
+.table-view .table-row-cell:empty { -fx-background-color: #0d1627; }
+.table-view .table-row-cell:selected { -fx-background-color: #2459a9; -fx-text-background-color: #ffffff; }
+.table-view .table-row-cell:selected .table-cell { -fx-text-fill: #ffffff; }
+.table-view .table-cell {
+    -fx-text-fill: #e2e8f0;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #26364f transparent;
+    -fx-padding: 5 7 5 7;
+    -fx-font-size: 11px;
+}
+.table-view .placeholder .label { -fx-text-fill: #94a3b8; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: #0b1120; }
+.tab-pane, .tab-pane .tab-header-area, .tab-pane .tab-header-background { -fx-background-color: #0b1120; }
+.tab-pane .tab { -fx-background-color: #17243a; -fx-border-color: #26344d; }
+.tab-pane .tab .tab-label { -fx-text-fill: #bac9df; -fx-font-weight: bold; }
+.tab-pane .tab:selected { -fx-background-color: #2459a9; }
+.tab-pane .tab:selected .tab-label { -fx-text-fill: white; }
+.progress-bar { -fx-accent: #2dd4bf; }
+.progress-bar > .track { -fx-background-color: #25334b; }
+.separator *.line { -fx-border-color: #293851; }
+
+/* Dark chart styling for the live CPU/JVM benchmark embedded in the existing metrics tab. */
+.chart {
+    -fx-background-color: #101a2c;
+    -fx-padding: 8;
+}
+.chart-title {
+    -fx-text-fill: #f1f5f9;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+.chart-plot-background { -fx-background-color: #0b1120; }
+.chart-vertical-grid-lines, .chart-horizontal-grid-lines { -fx-stroke: #26364f; }
+.axis { -fx-tick-label-fill: #aab7cf; }
+.axis-label { -fx-text-fill: #b8c7df; }
+.chart-legend { -fx-background-color: transparent; }
+.chart-legend-item { -fx-text-fill: #e2e8f0; }
