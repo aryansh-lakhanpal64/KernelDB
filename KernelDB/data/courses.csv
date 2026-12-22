@@ -1,0 +1,21 @@
+course_id,course_code,title,credits
+1,CS201,Database Systems,4
+2,CS202,Operating Systems,4
+3,CS203,Computer Networks,3
+4,CS204,System Design,3
+5,CS205,Data Structures and Algorithms,4
+6,CS206,Computer Organization and Architecture,4
+7,CS207,Theory of Computation,3
+8,CS208,Compiler Design,4
+9,CS209,Software Engineering,3
+10,CS210,Artificial Intelligence,4
+11,CS211,Machine Learning Foundations,4
+12,CS212,Distributed Systems,4
+13,CS213,Cryptography and Network Security,3
+14,CS214,Cloud Computing Architecture,3
+15,CS215,Discrete Mathematics,4
+16,CS216,Object-Oriented Programming in Java,4
+17,CS217,Linux Kernel and File Systems,4
+18,CS218,Transaction Processing Internals,3
+19,CS219,Information Retrieval and Indexing,3
+20,CS220,Parallel and Concurrent Programming,4
